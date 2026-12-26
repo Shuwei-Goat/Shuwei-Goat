@@ -1,7 +1,7 @@
 {
   "typing-game": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:04.999795+00:00",
+    "checked_at": "2026-12-26T08:50:59.511740+00:00",
     "http_status": 200,
     "url": "https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&duration=3200&pause=1400&color=45694F&center=true&vCenter=true&width=620&height=44&lines=Shuwei-Goat"
   },
@@ -43,79 +43,79 @@
   },
   "summary-profile-light": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:05.166205+00:00",
+    "checked_at": "2026-12-26T08:50:59.785374+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shuwei-Goat&theme=vue&animation=rise&duration=3&title_color=365847&text_color=365847&bg_color=F0F5EB&chart_color=669379"
   },
   "summary-profile-dark": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:05.870454+00:00",
+    "checked_at": "2026-12-26T08:51:00.244269+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shuwei-Goat&theme=nord_dark&animation=rise&duration=3&title_color=DCD9A9&text_color=E5E9DC&bg_color=23372B&chart_color=AFCAA3"
   },
   "summary-stats-light": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:06.028798+00:00",
+    "checked_at": "2026-12-26T08:51:00.419633+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shuwei-Goat&theme=vue&animation=fade&duration=3&title_color=365847&text_color=365847&bg_color=F0F5EB&chart_color=669379"
   },
   "summary-stats-dark": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:06.245899+00:00",
+    "checked_at": "2026-12-26T08:51:00.644332+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shuwei-Goat&theme=nord_dark&animation=fade&duration=3&title_color=DCD9A9&text_color=E5E9DC&bg_color=23372B&chart_color=AFCAA3"
   },
   "summary-languages-light": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:06.335028+00:00",
+    "checked_at": "2026-12-26T08:51:00.803201+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shuwei-Goat&theme=vue&animation=draw&duration=3&title_color=365847&text_color=365847&bg_color=F0F5EB&chart_color=669379"
   },
   "summary-languages-dark": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:06.649823+00:00",
+    "checked_at": "2026-12-26T08:51:00.955181+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shuwei-Goat&theme=nord_dark&animation=draw&duration=3&title_color=DCD9A9&text_color=E5E9DC&bg_color=23372B&chart_color=AFCAA3"
   },
   "summary-time-light": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:06.714741+00:00",
+    "checked_at": "2026-12-26T08:51:01.124777+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Shuwei-Goat&theme=vue&animation=stagger&duration=3&title_color=365847&text_color=365847&bg_color=F0F5EB&chart_color=669379&utcOffset=8"
   },
   "summary-time-dark": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:07.244945+00:00",
+    "checked_at": "2026-12-26T08:51:01.297539+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Shuwei-Goat&theme=nord_dark&animation=stagger&duration=3&title_color=DCD9A9&text_color=E5E9DC&bg_color=23372B&chart_color=AFCAA3&utcOffset=8"
   },
   "capsule-wave": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:07.374265+00:00",
+    "checked_at": "2026-12-26T08:51:01.452452+00:00",
     "http_status": 200,
     "url": "https://capsule-render.vercel.app/api?type=waving&height=230&color=0%3A669379%2C100%3ADCD9A9&text=Shuwei-Goat&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&section=header"
   },
   "capsule-rounded": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:07.509428+00:00",
+    "checked_at": "2026-12-26T08:51:01.647393+00:00",
     "http_status": 200,
     "url": "https://capsule-render.vercel.app/api?type=rounded&height=190&color=0%3A669379%2C100%3ADCD9A9&text=Shuwei-Goat&fontSize=62&fontColor=2F4A3F&fontAlignY=54&animation=fadeIn&section=header"
   },
   "capsule-blur": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:07.616581+00:00",
+    "checked_at": "2026-12-26T08:51:01.849755+00:00",
     "http_status": 200,
     "url": "https://capsule-render.vercel.app/api?type=blur&height=230&color=0%3A669379%2C100%3ADCD9A9&text=Shuwei-Goat&fontSize=62&fontColor=2F4A3F&fontAlignY=54&animation=scaleIn&section=header"
   },
   "summary-commits-light": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:07.793964+00:00",
+    "checked_at": "2026-12-26T08:51:02.069556+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shuwei-Goat&theme=vue&animation=load&duration=3&title_color=365847&text_color=365847&bg_color=F0F5EB&chart_color=669379"
   },
   "summary-commits-dark": {
     "state": "ok",
-    "checked_at": "2026-12-25T09:15:08.343876+00:00",
+    "checked_at": "2026-12-26T08:51:02.232985+00:00",
     "http_status": 200,
     "url": "https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shuwei-Goat&theme=nord_dark&animation=load&duration=3&title_color=DCD9A9&text_color=E5E9DC&bg_color=23372B&chart_color=AFCAA3"
   }
